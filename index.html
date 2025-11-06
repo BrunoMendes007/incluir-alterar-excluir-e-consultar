@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho Banco de dados</title>
+    
+    <link rel="stylesheet" href="style.css"> 
+</head>
+
+<body>
+    <h1>Incluir, Alterar, Excluir e Consultar</h1>
+
+    <div class="caixa-incluir"></div> 
+    <div class="caixa-alterar"></div>
+    <div class="caixa-excluir"></div>
+    <div class="caixa-consultar"></div>
+
+    <div class="caixa-tabela">
+        <h2>Tabela de Dados</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th> 
+                    <th>Idade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Neymar</td>
+                    <td>32</td>
+                </tr>
+                <tr>
+                    <td>Depay</td>
+                    <td>30</td>
+                </tr>
+                <tr>
+                    <td>Yuri Alberto</td>
+                    <td>25</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <div class="caixa-incluir">
+    <h3>Incluir Novo Registro</h3>
+    <form id="form-incluir">
+        <label for="nome-incluir">Nome:</label>
+        <input type="text" id="nome-incluir" name="nome">
+        
+        <label for="idade-incluir">Idade:</label>
+        <input type="number" id="idade-incluir" name="idade">
+        
+        <button type="submit" id="btn-incluir">Incluir</button>
+    </form>
+</div>
+
+<div class="caixa-alterar">
+    <h3>Alterar Registro Existente</h3>
+    <form id="form-alterar">
+        <label for="nome-chave">Nome a Alterar:</label>
+        <input type="text" id="nome-chave" name="nome-chave" placeholder="Ex: João">
+        
+        <hr> <label for="novo-nome">Novo Nome:</label>
+        <input type="text" id="novo-nome" name="novo-nome">
+        
+        <label for="nova-idade">Nova Idade:</label>
+        <input type="number" id="nova-idade" name="nova-idade">
+        
+        <button type="submit" id="btn-alterar">Alterar</button>
+    </form>
+</div>
+
+<div class="caixa-excluir">
+    <h3>Excluir Registro</h3>
+    <form id="form-excluir">
+        <label for="nome-excluir">Nome para Excluir:</label>
+        <input type="text" id="nome-excluir" name="nome-excluir" placeholder="Ex: Maria">
+        
+        <button type="submit" id="btn-excluir">Excluir</button>
+    </form>
+</div>
+
+<div class="caixa-consultar">
+    <h3>Consultar Registro</h3>
+    <form id="form-consultar">
+        <label for="nome-consultar">Nome para Consultar:</label>
+        <input type="text" id="nome-consultar" name="nome-consultar" placeholder="Ex: Maria">
+        
+        <button type="submit" id="btn-consultar">Consultar</button>
+    </form>
+</div>
+    <script src="script.js"></script> 
+</body>
+</html>
